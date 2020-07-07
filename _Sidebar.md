@@ -1,7 +1,7 @@
 ## 기획문서
 
 - [기획서](기획서)
-- [스토리 보드](스토리-보드)
+- [스토리 보드](https://docs.google.com/presentation/d/1phlxh_DmViuGn6KU2vfEXdJQusBoCTFTdccMTwiHvnk/edit?usp=sharing)
 - [요구사항 명세서](요구사항-명세서)
 
 ## 팀 규칙
